@@ -11,7 +11,7 @@ from datetime import datetime
 import time
 
 # Get backend URL from environment
-BACKEND_URL = os.getenv('REACT_APP_BACKEND_URL', 'https://6dacbd05-17f0-4f33-8e99-cfabefca8918.preview.emergentagent.com')
+BACKEND_URL = os.getenv('REACT_APP_BACKEND_URL', 'https://209161c9-9d30-42b6-b5fc-9f5387540862.preview.emergentagent.com')
 API_BASE = f"{BACKEND_URL}/api"
 
 class MetaChatTester:

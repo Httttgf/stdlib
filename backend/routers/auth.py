@@ -1,10 +1,10 @@
 from fastapi import APIRouter, HTTPException, status, Depends
 from motor.motor_asyncio import AsyncIOMotorDatabase
-from datetime import timedelta
+from datetime import timedelta, datetime
 from bson import ObjectId
 
 from models import UserRegistration, UserLogin, TokenResponse, UserResponse
-from auth import get_password_hash, verify_password, create_access_token, ACCESS_TOKEN_EXPIRE_MINUTES
+from auth import get_password_hash, verify_password, create_access_token, ACCESS_TOKEN_EXPIRE_MINUTES, verify_token
 from database import get_database
 
 router = APIRouter(prefix="/auth", tags=["Authentication"])
